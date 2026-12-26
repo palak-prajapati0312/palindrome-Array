@@ -1,0 +1,2 @@
+# palindrome-Array
+palindrome Array
